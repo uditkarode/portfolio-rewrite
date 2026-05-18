@@ -12,13 +12,13 @@
 		"@linaria/babel-preset": "^5.0.4",
 		"@linaria/core": "^7.0.0",
 		"@linaria/react": "^7.0.1",
-		"@wyw-in-js/vite": "^1.0.7",
+		"@wyw-in-js/vite": "^1.1.0",
 		"framer-motion": "^12.38.0",
 		"interactive": "^0.1.9",
-		"react": "^19.2.4",
-		"react-dom": "^19.2.4",
-		"react-router-dom": "^7.14.0",
-		"zustand": "^5.0.12"
+		"react": "^19.2.6",
+		"react-dom": "^19.2.6",
+		"react-router-dom": "^7.15.1",
+		"zustand": "^5.0.13"
 	},
 	"devDependencies": {
 		"@babel/preset-react": "^7.28.5",
@@ -26,10 +26,10 @@
 		"@trivago/prettier-plugin-sort-imports": "^6.0.2",
 		"@types/react": "^19.2.14",
 		"@types/react-dom": "^19.2.3",
-		"@vitejs/plugin-react": "^6.0.1",
-		"prettier": "^3.8.1",
-		"typescript": "^6.0.2",
-		"vite": "^8.0.7",
+		"@vitejs/plugin-react": "^6.0.2",
+		"prettier": "^3.8.3",
+		"typescript": "^6.0.3",
+		"vite": "^8.0.13",
 		"vite-plugin-svgr": "^5.2.0"
 	}
 }
