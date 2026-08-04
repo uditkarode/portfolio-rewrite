@@ -10,26 +10,26 @@
 	},
 	"dependencies": {
 		"@linaria/babel-preset": "^5.0.4",
-		"@linaria/core": "^7.0.0",
-		"@linaria/react": "^7.0.1",
-		"@wyw-in-js/vite": "^1.1.0",
-		"framer-motion": "^12.38.0",
+		"@linaria/core": "^8.1.1",
+		"@linaria/react": "^8.1.1",
+		"@wyw-in-js/vite": "^2.3.1",
+		"framer-motion": "^12.43.0",
 		"interactive": "^0.1.9",
-		"react": "^19.2.6",
-		"react-dom": "^19.2.6",
-		"react-router-dom": "^7.15.1",
-		"zustand": "^5.0.13"
+		"react": "^19.2.8",
+		"react-dom": "^19.2.8",
+		"react-router-dom": "^7.18.2",
+		"zustand": "^5.0.14"
 	},
 	"devDependencies": {
-		"@babel/preset-react": "^7.28.5",
-		"@babel/preset-typescript": "^7.28.5",
+		"@babel/preset-react": "^7.29.7",
+		"@babel/preset-typescript": "^7.29.7",
 		"@trivago/prettier-plugin-sort-imports": "^6.0.2",
-		"@types/react": "^19.2.14",
-		"@types/react-dom": "^19.2.3",
-		"@vitejs/plugin-react": "^6.0.2",
-		"prettier": "^3.8.3",
-		"typescript": "^6.0.3",
-		"vite": "^8.0.13",
+		"@types/react": "^19.2.18",
+		"@types/react-dom": "^19.2.4",
+		"@vitejs/plugin-react": "^6.0.5",
+		"prettier": "^3.9.6",
+		"typescript": "^7.0.2",
+		"vite": "^8.2.0",
 		"vite-plugin-svgr": "^5.2.0"
 	}
 }
