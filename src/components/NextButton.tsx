@@ -18,6 +18,7 @@ export default function NextButton(props: {
 			layoutId={LayoutIds.Button}
 			className={styles.buttonHolder}
 			style={props.style}
+			data-no-stars
 			{...(props.motion ?? {})}
 		>
 			<Link to={props.buttonLink}>

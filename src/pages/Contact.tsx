@@ -36,7 +36,11 @@ export default function Contact() {
 			rotatedButton
 			largeButton
 		>
-			<p style={{ color: theme.text }} className={styles.text}>
+			<p
+				style={{ color: theme.text }}
+				className={styles.text}
+				data-no-stars="lines"
+			>
 				The fastest way to reach me is through{" "}
 				<ContactPageLink to={contact.telegram} text="Telegram" />
 				.

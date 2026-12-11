@@ -53,6 +53,7 @@ export default function Project(props: {
 				className={styles.container}
 				variants={divVariants}
 				animate={variant}
+				data-no-stars
 			>
 				<div className={styles.content}>
 					{/* Repository name */}

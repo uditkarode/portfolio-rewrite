@@ -26,7 +26,7 @@ export default function Home() {
 
 	return (
 		<div className={cx("fill", "flex", "flex-center-children")}>
-			<div className="flex-col">
+			<div className="flex-col" data-no-stars>
 				{/* Colored Line */}
 				<ColoredLine
 					{...objectIf(!disableAnimations, {

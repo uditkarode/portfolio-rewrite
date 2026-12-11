@@ -20,6 +20,7 @@ import {
 	Routes,
 	useLocation,
 } from "react-router-dom";
+import Stars from "./components/Stars";
 import {
 	AnimationContextProvider,
 	animationContext,
@@ -47,6 +48,13 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 		</BrowserRouter>
 	</React.StrictMode>,
 );
+
+// stacking context, so that the stars are painted above the
+// background of the root and below the rest of its content
+const rootStyle = css`
+	position: relative;
+	isolation: isolate;
+`;
 
 const globalStyle = css`
 	:global() {
@@ -87,13 +95,20 @@ function Root() {
 
 	return (
 		<motion.div
-			className={cx("fill", "flex-col", "align-items-center", globalStyle)}
+			className={cx(
+				"fill",
+				"flex-col",
+				"align-items-center",
+				rootStyle,
+				globalStyle,
+			)}
 			style={{ "--accent-color": theme.accent } as CSSProperties}
 			animate={{
 				backgroundColor: theme.background,
 			}}
 			transition={{ duration: disableAnimations ? 0.4 : 0 }}
 		>
+			<Stars />
 			<Outlet />
 		</motion.div>
 	);

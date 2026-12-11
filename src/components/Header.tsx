@@ -14,7 +14,7 @@ export default function Header(props: { text: [string, string] }) {
 			: [LayoutIds.Title2, LayoutIds.Title1];
 
 	return (
-		<div className={styles.container}>
+		<div className={styles.container} data-no-stars>
 			<div className={cx("flex", "full-width", "align-items-center")}>
 				{/* Shapes */}
 				<motion.div layoutId={LayoutIds.Shapes} layout="position">
