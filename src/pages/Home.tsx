@@ -61,7 +61,7 @@ export default function Home() {
 						layoutId={LayoutIds.Title1}
 						layout="position"
 					>
-						Hi! I&lsquo;m
+						Hi! I&rsquo;m
 						<br />
 					</motion.p>
 
