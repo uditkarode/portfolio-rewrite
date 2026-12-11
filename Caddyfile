@@ -1,4 +1,5 @@
 :80 {
     root * /var/www/portfolio
+    try_files {path} /index.html
     file_server
 }
